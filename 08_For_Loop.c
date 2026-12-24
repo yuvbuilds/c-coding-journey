@@ -5,7 +5,7 @@ int main() {
 
     printf("Enter a positive number: ");
     scanf("%d", &n);
-    //loop from i=1up to n,incrementing i by 1in each iteration
+    //loop from i=1 up to n,incrementing i by 1in each iteration
     for (int i = 1; i <= n; i++) {
         //add the current value of i to sum (equivalent to sum=sum+i)
         sum += i;

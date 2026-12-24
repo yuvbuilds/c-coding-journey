@@ -1,13 +1,15 @@
-#include <stdio.h>                                      // Include standard input/output library
+#include <stdio.h>                                  // Include standard input/output library
 
-typedef struct {                                        // Define a struct and give it a short alias
-    int id;                                             // Integer member for item ID
-    float price;                                        // Float member for item price
-} Item;                                                 // 'Item' is now a usable type name
+struct Student {                                    // Define a custom structure named 'Student'
+    int roll;                                       // Integer member for roll number
+    float marks;                                    // Float member for marks
+};                                                  // Semicolon is required at the end of a struct
 
-int main() {                                            // Program execution starts here
-    Item book = {12, 249.50f};                          // Declare and initialize without writing 'struct'
+int main() {                                        // Program execution starts here
+    struct Student s1 = {101, 88.5f};               // Declare and initialize a Student variable
 
-    printf("ID: %d, Price: %.2f\n", book.id, book.price); // Print ID: 12, Price: 249.50
-    return 0;                                           // End program successfully
-}                                                       // End of 'main' function
+    printf("Roll: %d\n", s1.roll);                  // Access 'roll' using the dot (.) operator
+    printf("Marks: %.1f\n", s1.marks);              // Access 'marks' and print with 1 decimal place
+
+    return 0;                                       // End program successfully
+}                                                   // End of 'main' function
